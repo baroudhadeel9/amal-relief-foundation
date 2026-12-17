@@ -1,0 +1,46 @@
+{
+  "header": {
+    "brandName": "مؤسسة أمل للإغاثة والتجديد",
+    "shortName": "مؤسسة أمل",
+    "skipToContent": "تخطي إلى المحتوى الرئيسي",
+    "primaryNavLabel": "التنقل الرئيسي",
+    "menuOpen": "فتح القائمة",
+    "menuClose": "إغلاق القائمة",
+    "switchLanguageLabel": "English",
+    "switchLanguageAria": "التبديل إلى اللغة الإنجليزية",
+    "donateNow": "تبرع الآن",
+    "donateShort": "تبرع",
+    "nav": [
+      { "key": "home", "sectionId": "home", "label": "الرئيسية" },
+      { "key": "about", "sectionId": "about", "label": "من نحن" },
+      { "key": "initiatives", "sectionId": "our-work", "label": "المبادرات" },
+      { "key": "impact", "sectionId": "impact", "label": "الأثر" },
+      { "key": "news", "sectionId": "updates", "label": "الأخبار" },
+      { "key": "updates", "sectionId": "updates", "label": "التحديثات" },
+      { "key": "get-involved", "sectionId": "get-involved", "label": "تبرع وشارك" },
+      { "key": "contact", "sectionId": "contact", "label": "تواصل" }
+    ]
+  },
+  "hero": {
+    "kicker": "معاً ... نصنع الأمل",
+    "headline": "الأمل يبدأ بخطوة... ونصنع معًا فرقًا في غزة",
+    "description": "نعمل على إيصال الغذاء والمياه والمأوى والتعليم للأسر في غزة، بكرامة وشفافية، لنكون جزءًا من مستقبل أكثر أملًا.",
+    "primaryCta": "ادعم رسالة أمل",
+    "secondaryCta": "اكتشف أعمالنا",
+    "mainPhotoAlt": "طفلة تبتسم وتحتضن دميتها وسط أمل متجدد في غزة",
+    "pillars": [
+      {
+        "title": "توفير المأوى والأمان",
+        "subtitle": "خيام شتوية ورعاية طارئة"
+      },
+      {
+        "title": "تعزيز التعليم والمستقبل",
+        "subtitle": "مساحة آمنة للتعلم والعمل"
+      },
+      {
+        "title": "دعم العائلات وتلبية احتياجاتهم",
+        "subtitle": "غذاء ومياه وزكاة مباشرة"
+      }
+    ]
+  }
+}

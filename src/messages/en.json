@@ -1,0 +1,46 @@
+{
+  "header": {
+    "brandName": "Amal Relief & Renewal Foundation",
+    "shortName": "Amal Foundation",
+    "skipToContent": "Skip to main content",
+    "primaryNavLabel": "Primary",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "switchLanguageLabel": "العربية",
+    "switchLanguageAria": "Switch language to Arabic",
+    "donateNow": "Donate Now",
+    "donateShort": "Donate",
+    "nav": [
+      { "key": "home", "sectionId": "home", "label": "Home" },
+      { "key": "about", "sectionId": "about", "label": "About" },
+      { "key": "initiatives", "sectionId": "our-work", "label": "Initiatives" },
+      { "key": "impact", "sectionId": "impact", "label": "Impact" },
+      { "key": "news", "sectionId": "updates", "label": "News" },
+      { "key": "updates", "sectionId": "updates", "label": "Updates" },
+      { "key": "get-involved", "sectionId": "get-involved", "label": "Get Involved" },
+      { "key": "contact", "sectionId": "contact", "label": "Contact" }
+    ]
+  },
+  "hero": {
+    "kicker": "Together ... We Nurture Hope",
+    "headline": "Hope begins with a single step — together, we make a difference in Gaza.",
+    "description": "We work to deliver food, clean water, winter shelter, and education to families in Gaza, with dignity and transparency, helping build a more hopeful future.",
+    "primaryCta": "Support Amal's Mission",
+    "secondaryCta": "Explore Our Work",
+    "mainPhotoAlt": "Smiling child holding her teddy bear reflecting hope and resilience in Gaza",
+    "pillars": [
+      {
+        "title": "Shelter & Safety",
+        "subtitle": "Winter tents & emergency care"
+      },
+      {
+        "title": "Education & Future",
+        "subtitle": "Learning & freelance sanctuary"
+      },
+      {
+        "title": "Direct Family Support",
+        "subtitle": "Food, water, Zakat & urgent aid"
+      }
+    ]
+  }
+}
